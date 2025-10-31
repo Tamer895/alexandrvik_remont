@@ -1,0 +1,21 @@
+{
+    "carousel_interval_ms": "7500",
+
+    "phone_number": "+7 (495) 134-93-85",
+    "phone_number_href": "+74951349385",
+
+    "working_time": "Пн–Пт, 10:00–19:00",
+    
+    "city_for_landing": "в Москве",
+
+    "address": "Москва, м. Дмитровская",
+    "detailed_address": "Учебный центр",
+
+    "ie": "ИП Дьячин Александр Сергеевич",
+    "inn": "340603817660",
+    "ogrnip": "322508100574782",
+    "copyright_text": "© 2025 Федерация Мастеров. Все права защищены.",
+
+    "token": "2d9cbcd376c43532627d2433dd9dc592df6a47ca68bd564598fae99661629de341ea3d7d317cc842",
+    "api_route": "https://cpa.ruki-iz-plech.ru/api/leads/create"
+}
